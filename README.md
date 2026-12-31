@@ -48,6 +48,20 @@ npm run preview   # เปิดดูไฟล์ production build
 | `/about` | เกี่ยวกับเรา + เงื่อนไข/ความเป็นส่วนตัว/คุกกี้/ช่วยเหลือ |
 | `/login` | เข้าสู่ระบบ |
 
+## เผยแพร่บน GitHub Pages
+
+- **เว็บไซต์:** https://tongrapeeza.github.io/hotelthai/
+- **Repository:** https://github.com/tongrapeeza/hotelthai
+- ไฟล์เว็บไซต์สำหรับ production ถูก build ไว้ที่โฟลเดอร์ `dist` และเผยแพร่ผ่าน branch `gh-pages`
+
+อัปเดตเว็บไซต์ใหม่ได้ด้วยคำสั่ง:
+
+```bash
+npm run deploy
+```
+
+คำสั่งนี้จะตรวจ TypeScript, build ไฟล์ production, สร้าง `404.html` สำหรับ SPA routing และ push ไฟล์ไปยัง branch `gh-pages` อัตโนมัติ
+
 ## หมายเหตุ
 
 - ข้อมูลโรงแรม ห้องพัก และรีวิวเป็นข้อมูลตัวอย่างสำหรับสาธิตทั้งหมด

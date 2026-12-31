@@ -20,6 +20,7 @@ import {
   Wifi,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { asset } from '../lib/asset';
 import { formatPrice } from '../lib/format';
 
 const spaces = [
@@ -29,7 +30,7 @@ const spaces = [
     city: 'กรุงเทพมหานคร',
     price: 450,
     rating: 9.1,
-    image: '/images/img-33.jpg',
+    image: asset('images/img-33.jpg'),
     tags: ['Wi-Fi ความเร็วสูง', 'ปลั๊กไฟทุกที่นั่ง', 'ห้องประชุม'],
     note: 'พื้นที่ทำงานร่วมใจกลางย่านธุรกิจ ใกล้ BTS ช่องนนทรี',
   },
@@ -39,7 +40,7 @@ const spaces = [
     city: 'เชียงใหม่',
     price: 290,
     rating: 8.9,
-    image: '/images/img-27.jpg',
+    image: asset('images/img-27.jpg'),
     tags: ['กาแฟไม่อั้น', 'สวนกลางแจ้ง', 'โทรศัพท์ฟรี'],
     note: 'คาเฟ่โคเวิร์กกิ้งบรรยากาศอบอุ่น เหมาะกับการทำงานแบบช้า ๆ',
   },
@@ -49,7 +50,7 @@ const spaces = [
     city: 'ขอนแก่น',
     price: 250,
     rating: 8.7,
-    image: '/images/img-32.jpg',
+    image: asset('images/img-32.jpg'),
     tags: ['ห้องประชุมส่วนตัว', 'ที่จอดรถ', 'เปิด 24 ชม.'],
     note: 'พื้นที่ทำงานสำหรับสตาร์ทอัพและทีมขนาดเล็กในใจกลางขอนแก่น',
   },
@@ -322,8 +323,8 @@ export function AboutPage() {
       <section className="section">
         <div className="container about-story">
           <div className="about-story-images">
-            <img className="about-img-main" src="/images/img-12.jpg" alt="โรงแรมที่คัดสรรโดย HotelThai" />
-            <img className="about-img-sub" src="/images/img-26.jpg" alt="รีสอร์ทริมน้ำในประเทศไทย" />
+            <img className="about-img-main" src={asset('images/img-12.jpg')} alt="โรงแรมที่คัดสรรโดย HotelThai" />
+            <img className="about-img-sub" src={asset('images/img-26.jpg')} alt="รีสอร์ทริมน้ำในประเทศไทย" />
             <span className="about-badge"><strong>ตั้งแต่ปี 2016</strong><small>ดูแลทุกการเดินทางของคุณ</small></span>
           </div>
           <div className="about-story-copy">

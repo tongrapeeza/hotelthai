@@ -1,6 +1,7 @@
 import type { Hotel, RoomType } from '../types';
+import { asset } from '../lib/asset';
 
-const img = (n: number) => `/images/img-${String(n).padStart(2, '0')}.jpg`;
+const img = (n: number) => asset(`images/img-${String(n).padStart(2, '0')}.jpg`);
 
 const GALLERY_POOL = [19, 23, 32, 34, 35, 25, 28, 30, 16, 36];
 const ROOM_IMAGES = [19, 23, 34];
@@ -726,7 +727,7 @@ export const SAMPLE_BOOKING = {
   id: '2763417',
   hotelSlug: 'ayothaya-hotel',
   hotelName: 'โรงแรมอโยธยา',
-  hotelImage: '/images/img-01.jpg',
+  hotelImage: img(1),
   stars: 3,
   address: '27/12 หมู่ 6 ตำบลไผ่ลิง อำเภอพระนครศรีอยุธยา จังหวัดพระนครศรีอยุธยา 13000 ประเทศไทย',
   city: 'พระนครศรีอยุธยา',

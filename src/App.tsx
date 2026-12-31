@@ -26,7 +26,7 @@ function ScrollManager() {
 export default function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <ScrollManager />
         <Header />
         <main className="app-main">

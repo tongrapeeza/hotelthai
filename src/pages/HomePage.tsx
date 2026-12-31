@@ -21,6 +21,7 @@ import {
 import { DEFAULT_SEARCH, destinations, hotels } from '../data/hotels';
 import { useApp } from '../context/AppContext';
 import { addDays, buildSearchParams } from '../lib/format';
+import { asset } from '../lib/asset';
 import { HotelCard } from '../components/HotelCard';
 
 type SearchTab = 'stay' | 'activity' | 'coworking';
@@ -34,7 +35,7 @@ const promos = [
     desc: 'รับเครดิตเงินคืนสูงสุด 1,000 บาท เมื่อชำระด้วยบัตรเครดิต UOB ที่ร่วมรายการ',
     overlayTitle: 'ไฮไลต์! โรงแรมยอดนิยม',
     overlaySub: 'โรงแรมคัดสรรพร้อมข้อเสนอพิเศษ',
-    image: '/images/img-32.jpg',
+    image: asset('images/img-32.jpg'),
     cta: 'ดูข้อเสนอที่ร่วมรายการ',
   },
   {
@@ -45,7 +46,7 @@ const promos = [
     desc: 'เพลิดเพลินกับที่พักคัดสรรทั่วไทย พร้อมอาหารเช้าฟรีเมื่อจองล่วงหน้า 14 วัน',
     overlayTitle: 'พักผ่อนริมน้ำอย่างมีสไตล์',
     overlaySub: 'รีสอร์ทและบูทีคโฮเทลคัดสรรโดย HotelThai',
-    image: '/images/img-26.jpg',
+    image: asset('images/img-26.jpg'),
     cta: 'เริ่มต้นค้นหาที่พัก',
   },
   {
@@ -56,7 +57,7 @@ const promos = [
     desc: 'โรงแรมริมน้ำและรีสอร์ทบรรยากาศดี เริ่มต้นเพียงวันละ 1,090 บาท รวมอาหารเช้า',
     overlayTitle: 'หลบเมืองไปพักใจใกล้ ๆ',
     overlaySub: 'ใช้เวลาเดินทางน้อย แต่ได้พักผ่อนเต็มที่',
-    image: '/images/img-04.jpg',
+    image: asset('images/img-04.jpg'),
     cta: 'เลือกที่พักวันหยุดยาว',
   },
 ];
