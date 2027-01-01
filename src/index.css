@@ -1389,7 +1389,7 @@ textarea {
   position: relative;
   display: grid;
   grid-template-columns: 1.08fr 0.92fr;
-  min-height: 258px;
+  height: 300px;
   overflow: hidden;
   border: 1px solid #e7ecf5;
   border-radius: 16px;
@@ -1402,7 +1402,9 @@ textarea {
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  padding: 32px 42px 32px 68px;
+  height: 100%;
+  overflow: hidden;
+  padding: 28px 42px 28px 68px;
   background: radial-gradient(125% 140% at 0% 0%, #ffffff 0%, #f4f8ff 62%, #eaf1ff 100%);
 }
 
@@ -1462,14 +1464,18 @@ textarea {
 
 .promo-visual {
   position: relative;
-  min-height: 258px;
+  height: 100%;
+  min-height: 0;
   overflow: hidden;
 }
 
 .promo-visual img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   animation: fadeIn 0.5s ease;
 }
 
@@ -1477,6 +1483,7 @@ textarea {
   content: '';
   position: absolute;
   inset: 0;
+  z-index: 1;
   background: linear-gradient(180deg, rgba(7, 25, 72, 0) 34%, rgba(7, 25, 72, 0.84) 100%);
 }
 
@@ -1485,7 +1492,7 @@ textarea {
   right: 26px;
   bottom: 26px;
   left: 26px;
-  z-index: 1;
+  z-index: 2;
   color: #fff;
 }
 
@@ -6891,6 +6898,35 @@ textarea {
   .account-nav-logout {
     margin-left: 0;
   }
+
+  /* Promo banners share one fixed size across all slides */
+  .promo-card {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .promo-copy {
+    height: 248px;
+    padding: 22px 26px;
+  }
+
+  .promo-visual {
+    height: 190px;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .promo-arrow {
+    display: none;
+  }
+
+  .promo-dots button {
+    background: rgba(255, 255, 255, 0.55);
+  }
+
+  .promo-dots button.is-active {
+    background: #fff;
+  }
 }
 
 @media (max-width: 640px) {
@@ -7079,6 +7115,7 @@ textarea {
   }
 
   .promo-copy {
+    height: 312px;
     padding: 22px 20px 24px;
   }
 
@@ -7092,8 +7129,9 @@ textarea {
   }
 
   .promo-visual {
-    min-height: 178px;
-    max-height: 200px;
+    height: 180px;
+    min-height: 0;
+    max-height: none;
   }
 
   .promo-visual-overlay {
